@@ -1,0 +1,1 @@
+# mvstore_email-assets
